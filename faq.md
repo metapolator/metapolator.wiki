@@ -70,6 +70,8 @@ We develop on Github, because it offers [_social coding_](https://help.github.co
 
 ![Watch Metapolator on Github](http://metapolator.com/images/wiki/watch-us.png) 
 
+If you are a developer, you read read (and contribute) to our [contributing guidelines](https://github.com/metapolator/metapolator/blob/master/CONTRIBUTING.md)
+
 #### How do I donate money to the project?
 
 The project technical lead, Lasse Fister, is accepting donations via PayPal at `lasse@graphicore.de`
