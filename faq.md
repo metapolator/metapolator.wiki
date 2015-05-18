@@ -70,7 +70,7 @@ We develop on Github, because it offers [_social coding_](https://help.github.co
 
 ![Watch Metapolator on Github](http://metapolator.com/images/wiki/watch-us.png) 
 
-If you are a developer, you read read (and contribute) to our [contributing guidelines](https://github.com/metapolator/metapolator/blob/master/CONTRIBUTING.md)
+If you are a developer, you can join us on something already on [our roadmap](https://github.com/metapolator/metapolator/wiki/faq#what-is-the-roadmap) or contribute your own ideas by following our [contributing guidelines](https://github.com/metapolator/metapolator/blob/master/CONTRIBUTING.md)
 
 #### How do I donate money to the project?
 
