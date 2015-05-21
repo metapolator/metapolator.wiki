@@ -183,6 +183,13 @@ define(["./StaticParent"], function(parent) {
         
         // somethingGeneric is available here
         this.somethingGeneric();
+        // when using `this` be careful of the context in
+        // that your module is used!
+        // works in this context:
+        //    staticChild.do()
+        // fails in this context:
+        //     var do = staticChild.do;
+        //     do();
     }
     
     return staticChild;
