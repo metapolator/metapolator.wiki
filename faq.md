@@ -211,6 +211,4 @@ Wei Huang was an early contributor and described the project like this:
 >
 > 1: Metapolator can parse already existing fonts (such as PostScript Type 1 or OpenType) but they need to be broken up into separate shapes resembling strokes. Technically only on-curve anchor points are required — the off-curve control points are currently not read by Metapolator although these control points can be used by Metafont.
 
-He also made this video showing the tool in use:
-
-<iframe width="960" height="720" src="https://www.youtube-nocookie.com/embed/M8-FnVDK6ig?rel=0&amp;showinfo=0" frameborder="0" allowfullscreen></iframe>
+He also made this video showing the tool in use: <http://youtu.be/M8-FnVDK6ig>
