@@ -114,7 +114,7 @@ So we decided that keeping the system entirely in JavaScript was viable and woul
 
 ##### Is swapping out native development and toolchains for various abstractions on top of the web technologies stack really a good idea?
 
-_This question came up during the Q+A of [@davelab6's presentation of Metapolator](https://github.com/davelab6/lgm-2015/blob/master/goodbye-fontforge.md) at the Libre Graphics Meeting in May 2015, and this text was written by Dave in a discussion with [@hodefoting](http://pippin.gimp.org)
+_This question came up during the Q+A of [@davelab6's presentation of Metapolator](https://github.com/davelab6/lgm-2015/blob/master/goodbye-fontforge.md) at the Libre Graphics Meeting in May 2015, and this text was written by Dave in a discussion with [@hodefoting](http://pippin.gimp.org)_
 
 Dave presented a brief history of his involvement in libre graphics, how he became dishearted by the rate of progress with FontForge, and how he saw Metapolator and other web-based font applications as more likely to become participatory projects and deliver the promise of user freedom made by the software freedom movement.
 His argument is that since most graphic designers and typographers are trained to build websites: they now learn how to create HTML/CSS markup and do basic JS programming.
@@ -194,7 +194,23 @@ https://github.com/metapolator/metapolator/issues/109
 #### What were the previous versions of Metapolator like?
 
 Simon Egli led the development of 2 Metapolator prototypes in 2013/2014, until the current version began after the Libre Graphics Meeting 2014 in Leipzig. 
-These were important for understanding the defining concepts of Metapolator in a concrete way.
+These early versions were important for understanding the defining concepts of Metapolator in a concrete way.
 Here is a screenshot of the 2nd prototype, on January 30 2014:
 
 ![Metapolator at 2014-01-30](https://cloud.githubusercontent.com/assets/261579/7455987/edc1732e-f24e-11e4-913e-37012d53ed89.png)
+
+Wei Huang was an early contributor and described the project like this:
+
+> Metapolator is a web-based parametric font editor. It provides a GUI for designing with Metafont — a program and language for semi-algorithmic specification of fonts. 
+>
+> This early version was developed by Simon and Walter Egli and I with my contribution on conceptualising, UI design, typeface design, Metafont coding and writing parsing scripts in Python. 
+>
+> A Metafont is produced by specifying the central skeleton of shapes — for which there are "pens" of different angles and widths along the skeleton — rather than the outline of the shapes (with bezier curves for example). As the font shapes are defined through equations, they can be parameterised along axes such as aspect ratio, weight, slant, stroke width, contrast and so on. By defining the design space through parameters, Metafont does not simply design 'fonts' but entire families, hence meta-fonts. 
+>
+> Metapolator can create a Metafont by parsing specially prepared UFO (Universal Font Object) files containing basic font outlines [1]. The fonts can be meta-designed within the Metapolator interface, for example, a curve needs to always connect to another stem, or the angle of a curve should end from 40° to 60° depending on the width of the glyph. Metapolator allows the designer to utilise Metafont without having to write any Metafont code. 
+>
+> 1: Metapolator can parse already existing fonts (such as PostScript Type 1 or OpenType) but they need to be broken up into separate shapes resembling strokes. Technically only on-curve anchor points are required — the off-curve control points are currently not read by Metapolator although these control points can be used by Metafont.
+
+He also made this video showing the tool in use:
+
+<iframe width="960" height="720" src="https://www.youtube-nocookie.com/embed/M8-FnVDK6ig?rel=0&amp;showinfo=0" frameborder="0" allowfullscreen></iframe>
