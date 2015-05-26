@@ -68,7 +68,7 @@ No matter what is being shown in the parameter panel, the layout maintains the f
   * Tension
   * Weight
     * level 3 **operators and values**:
-    * = (assignment) or : (inherent value)
+    * = (assignment) or : (de facto value)
     * ×
     * ÷
     * +
@@ -88,7 +88,7 @@ _This means that the parameter panel is split in two, a master and a glyph part;
 
 _An example shows how the parameter panel works, currently one glyph is selected in the specimen. At the top is the master section, where any number of parameter expressions can appear that work on the whole master. In this case two have been defined for this master, for Width and Slant. Both Master and Glyph sections have Add buttons (not Swiss flags) in their headings to add more expressions._
 
-_In the glyph section all parameters are shown (in this case all possible 8). Each one has an assigned value (=) or an inherent value (:) coming from lower levels that we cannot display right now. Independently, Tension and Weight also show that a range of values exists for this selection (the glyph). The black pen nib symbols indicate that 4 parameters have effective values, resulting from expressions. For Width and Slant this is the result of the Master expressions, for Spacing and Sidebearings it is the result of a single local expression (these parameters are coupled by Spacing = Sidebearing-front + Sidebearing-back)._
+_In the glyph section all parameters are shown (in this case all possible 8). Each one has an assigned value (=) or a de facto value (:) coming from lower levels that we cannot display right now. Independently, Tension and Weight also show that a range of values exists for this selection (the glyph). The black pen nib symbols indicate that 4 parameters have effective values, resulting from expressions. For Width and Slant this is the result of the Master expressions, for Spacing and Sidebearings it is the result of a single local expression (these parameters are coupled by Spacing = Sidebearing-front + Sidebearing-back)._
 
 #### starting simple
 Here are the absolute simplest forms the parameter panel can have. This is what we expect to show right after a ufo has been imported.
@@ -103,7 +103,7 @@ When one or more glyphs are the selection:
 
 ![](http://mmiworks.net/metapolator/demoparasimpleglyph.png)
 
-The simplest state is no expressions at master level and at glyph level all the parameters are shown with straight values. Most of the parameters are best modelled as being glyph-level and can be represented with a value-assignment expression. Some parameters are obviously sub-glyph parameters (Tension & Weight) and shown to have inherent values. 
+The simplest state is no expressions at master level and at glyph level all the parameters are shown with straight values. Most of the parameters are best modelled as being glyph-level and can be represented with a value-assignment expression. Some parameters are obviously sub-glyph parameters (Tension & Weight) and shown to have de facto values. 
 
 ##### ranges
 It is very normal that even in this simplest form ranges are shown.
@@ -112,7 +112,7 @@ Ranges are shown when for a parameter expression multiple, and different, data v
 
 When a multiple selection is the context and for some of the selected objects a parameter expression is define _(say + 2)_ and for the rest not, then for the ones missing a **trivial expression** is inserted _(in this example + 0)_, which builds a range to display _(+ 0 to 2)_.
 
-The trivial expressions are: × 1, ÷ 1, + 0, - 0, max \<assigned/inherent value\>, min \<assigned/inherent value\>.
+The trivial expressions are: × 1, ÷ 1, + 0, - 0, max \<assigned/de facto value\>, min \<assigned/de facto value\>.
 
 ##### action!
 To achieve their goals users can perform the following actions:
@@ -175,8 +175,8 @@ In principle any parameter expression can be removed, or have its parameter or o
 Some expressions cannot be removed, nor changed, **all of these are in the glyph section**—
 
 * any effective value expression;
-* any inherent value expression;
-* any value assign expression that on removal would be automatically replaced by an inherent value expression **with the same value**.
+* any de facto value expression;
+* any value assign expression that on removal would be automatically replaced by a de facto value expression **with the same value**.
 
 Any expression that can be removed/changed highlights on mouse-over (no delay) the area taken up by the operator and—if it is displayed at the same line as this operator—the parameter label (all possible shown here):
 
@@ -208,16 +208,16 @@ When a new value is committed by users (i.e. by a return or on blur) the data of
 
 **special rules** for some operators:
 
-* committing a new value for an **inherent value** operator (:) changes it to a value assign (=) one;
+* committing a new value for an **de facto value** operator (:) changes it to a value assign (=) one;
 * committing a new value for either **min** or **max** operator triggers a check: that for this parameter there is not a min expression with a higher value than a max expression; note that the min and max can appear in both Master and Glyph sections, and that only effective expressions matter; _a min that is defined in the Master section but is overridden by a min in the Glyph section does not matter;_
   * when the x-over occurs (min higher than max), then the value that was just committed is not used for data and display, the value field is kept/brought back to edit state (even scrolled back into view when necessary) and the text of the field is drawn in red.
 * committing a new value for an **effective value** (i.e. overwriting a calculated outcome) triggers a **calc-back**: the inverse of the [math section](https://github.com/metapolator/metapolator/wiki/working-UI-demo#the-math); here it is in strict order:
-  1. if a min or max is defined for this parameter and the new effective value can be made valid by simply redefining the value of this min or max (to the same value), without the need to touch the assigned or inherent value, then **just do it** and stop evaluating the rules below;
+  1. if a min or max is defined for this parameter and the new effective value can be made valid by simply redefining the value of this min or max (to the same value), without the need to touch the assigned or de facto value, then **just do it** and stop evaluating the rules below;
   * apply the inverse of any master-level addition (+) and subtraction (-) expressions;
   * apply the inverse of any master-level multiplication (×) and divide (÷) expressions;
   * apply the inverse of any glyph-level addition (+) and subtraction (-) expressions;
   * apply the inverse of any glyph-level multiplication (×) and divide (÷) expressions;
-  * the value that is the result from the computations above is the new assigned value (=) of this parameter (if it had an inherent value (:) up to now, this is replaced by an assigned one);
+  * the value that is the result from the computations above is the new assigned value (=) of this parameter (if it had a de facto value (:) up to now, this is replaced by an assigned one);
   * done.
 
 ##### changing ranges
@@ -235,8 +235,8 @@ The range that is being changed can be of effective values (actually, that is a 
 #### the math
 Calculating the effective value of each parameter is done in the following, strict order:
 
-1. take the assigned or inherent value—
-  * an assigned value on any level beats an inherent one;
+1. take the assigned or de facto value—
+  * an assigned value on any level beats a de facto one;
   * an assigned value on glyph level beats an assigned value on master level.
 * apply any glyph-level multiplication (×) and divide (÷) expressions;
 * apply any glyph-level addition (+) and subtraction (-) expressions;
