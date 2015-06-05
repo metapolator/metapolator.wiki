@@ -1,3 +1,5 @@
+> Demo of CPS: http://metapolator.com/red-pill-demo/
+
 Metapolator is a parametric font tool. 
 To make working with parameters familiar to web developers, we use the language of Cascading Style Sheets.
 
