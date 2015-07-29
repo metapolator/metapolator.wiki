@@ -58,7 +58,8 @@ Metapolator technology can also be used via Terminal, and these two screencasts 
 
 Most font editors are not parametric, and those that are require designers to be good with programming to create new parameters.
 The biggest difference is that Metapolator enables designers to create parametric type systems entirely visually, with zero coding. 
-Yet under the hood, the Metapolator CPS technology offers an elegant new way to code such systems for those who wish to.
+Yet under the hood, the Metapolator technology offers an elegant new way to code such systems for those who wish to.
+We call this technology [Cascading Properties Sheets](cascading-properties-sheets) or CPS.
 
 #### How can I contribute to the project?﻿
 
