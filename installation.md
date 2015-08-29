@@ -45,6 +45,14 @@ npm install metapolator/metapolator
 
 ## Command-line interface
 
+In general the command `metapolator help` will give some overview. 
+
+```
+metapolator serve -p 8080 your/metapolator/project.mp;
+```
+
+Example projects are available from https://github.com/jeroenbreen/Canola (with a faster loading project with just a few glyphs at https://github.com/jeroenbreen/Canola-min)
+
 An example session (remembering first to `vagrant ssh`!):
 
 ```
