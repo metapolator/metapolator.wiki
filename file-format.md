@@ -15,37 +15,42 @@ The following directory diagram shows the additions to UFOv3 that are specific t
 ```
 my-first-master.ufo          UFOv3 directory
 ├── data
-|   ├── com.metapolator.globals.cps      Cascading Properties Sheet file, 
-|   |                                    with data global to all layers
-|   |
-|   ├── com.metapolator.skeleton001.cps  Cascading Properties Sheet file, 
-|   |                                    with data local to the layer.
-|   |
-|   ├── com.metapolator.skeleton002.cps  Cascading Properties Sheet file, 
-|   |                                    with data local to the layer.
-|   |
-│   └── com.metapolator.skeleton003.cps  Cascading Properties Sheet file, 
-│                                        with data local to the layer.
+|   └── com.metapolator
+│       └── cps
+|           ├── base.cps         Cascading Properties Sheet file, 
+|           |                    with data imported closed contours
+|           |                    
+|           ├── globals.cps      Cascading Properties Sheet file, 
+|           |                    with data global to all layers
+|           |                                    
+|           ├── skeleton001.cps  Cascading Properties Sheet file, 
+|           |                    with data local to the layer.
+|           |
+|           ├── skeleton002.cps  Cascading Properties Sheet file, 
+|           |                    with data local to the layer.
+|           |
+│           └── skeleton003.cps  Cascading Properties Sheet file, 
+│                                with data local to the layer.
 │
-├── glyphs                   UFOv3 layer directory, where we store
-|   │                        the original imported closed contours
+├── glyphs                       UFOv3 layer directory, where we store
+|   │                            the original imported closed contours
 |   └── ... (UFOv3 GLYF files)
 |
-├── glyphs.skeleton001       a UFOv3 layer directory where we store
-|   │                        a skeleton as open contours, created 
-|   |                        by inference of the glyphs layer during import 
+├── glyphs.skeleton.base         a UFOv3 layer directory where we store
+|   │                            a skeleton as open contours, created by
+|   |                            inference of glyph layer during import 
 |   └── ... (UFOv3 GLYF files)
 |
-├── glyphs.skeleton002       a UFOv3 layer directory where we store
-|   │                        a skeleton as open contours, created
-|   |                        by the user cloning the first skeleton
-|   |                        and adjusting its positions 
+├── glyphs.skeleton.001          a UFOv3 layer directory where we store
+|   │                            a skeleton as open contours, created
+|   |                            by the user cloning the first skeleton
+|   |                            and adjusting its positions 
 |   └── ... (UFOv3 GLYF files)
 |
-├── glyphs.skeleton003       a UFOv3 layer directory where we store
-|   │                        a skeleton as open contours, created
-|   |                        by the user cloning the first skeleton
-|   |                        and adjusting its positions 
+├── glyphs.skeleton.002          a UFOv3 layer directory where we store
+|   │                            a skeleton as open contours, created
+|   |                            by the user cloning the first skeleton
+|   |                            and adjusting its positions 
 |   └── ... (UFOv3 GLYF files)
 |
 └── ... (UFOv3 stuff)
