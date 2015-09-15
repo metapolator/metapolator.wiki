@@ -112,7 +112,7 @@ the masters.
 
 
 ### UFO + Skeleton + CPS
-[Here's a discussion about how the data is going to be serialized/represented on disc.](./metapolator-project-file-format.md)
+[Here's a discussion about how the data is going to be serialized/represented on disc.](./file-format.md)
 
 ### CPS -- Cascading Parameter Sheets
 
