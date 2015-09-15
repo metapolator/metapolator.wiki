@@ -16,6 +16,10 @@ The following directory diagram shows the additions to UFOv3 that are specific t
 my-first-master.ufo          UFOv3 directory
 ├── data
 |   └── com.metapolator
+|       ├── project.yaml         This file defines the masters by
+|       |                        mapping the master name to a cps
+|       |                        cps file plus a skeleton layer.
+|       ├── log.yaml             Project log entries (not much used yet).
 │       └── cps
 |           ├── base.cps         Cascading Properties Sheet file, 
 |           |                    with data imported closed contours
