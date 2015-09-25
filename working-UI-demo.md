@@ -26,7 +26,7 @@ When not:
 * Close
 
 ## parameters panel
-Her is the list of _possible_ parameters we could support:
+Here is the list of _possible_ parameters we could support:
 
 * Width _(of the skeleton curves bounding box)_
 * Height _(of the skeleton curves bounding box)_
