@@ -36,7 +36,7 @@ Her is the list of _possible_ parameters we could support:
 * horizontal metrics _(all measured to the edge of the skeleton curves bounding box)_
   * spacing _(total space surrounding this glyph, = front + back)_
   * sidebearings _(value pair, e.g. “40|30”, = front|back, **not** left|right)_
-* X-height _(unlikely to be realised with a descent workflow, because it works only for latin and needs either preparation in the incoming ufo, or a glyph selection in the specimen to not mess up all kinds of glyphs that are not lowercase latin)_
+* ~~X-height~~
 
 These work on the selections that can be made in the specimen, i.e. (multiple) masters and (multiple) glyphs.
 
@@ -61,7 +61,7 @@ No matter what is being shown in the parameter panel, the layout maintains the f
   * level 2 **parameter**:
   * Width
   * Height
-  * X-height
+  * ~~X-height~~
   * Slant
   * Spacing
   * Sidebearings
