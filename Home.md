@@ -17,9 +17,10 @@ Software Development
 
 Misc
 * [Terminology](https://github.com/metapolator/metapolator/wiki/Terminology)
-* [Version 0.0.1](https://github.com/metapolator/metapolator/wiki/v1)
-  * [Step by Step Guide](https://docs.google.com/document/d/1fiYpDxoBaiymMjzxptRZr6HkDaF3QqdEZuq_Vdz2JjU/edit)
 * [Related Projects](https://github.com/metapolator/metapolator/wiki/related-projects)
+* [Historical v1 documentation](https://github.com/metapolator/metapolator/wiki/v1)
+  * [v1 Step by Step Guide](https://docs.google.com/document/d/1fiYpDxoBaiymMjzxptRZr6HkDaF3QqdEZuq_Vdz2JjU/edit)
+
 
 Conferences presenting Metapolator
 * [Libre Graphics Meeting, Liepzig, Germany](http://libregraphicsmeeting.org/2014) Simon Egli and Nicolas Pauly
