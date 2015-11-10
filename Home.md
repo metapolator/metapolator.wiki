@@ -13,7 +13,7 @@ Software Development
   * [API](https://github.com/metapolator/metapolator/issues/332)
 * [Architecture](https://github.com/metapolator/metapolator/wiki/architecture)
 * [Roadmap](https://github.com/metapolator/metapolator/wiki/roadmap)
-* [Coding Style](https://github.com/metapolator/metapolator/wiki/coding-style)
+* [Coding Style](https://github.com/metapolator/metapolator/blob/master/CONTRIBUTING.md)
 
 Misc
 * [Terminology](https://github.com/metapolator/metapolator/wiki/Terminology)
