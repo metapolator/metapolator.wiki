@@ -26,7 +26,7 @@ Conferences presenting Metapolator
 * [Automatic Type Design, ANRT, Nancy, France](http://automatic-type-design.anrt-nancy.fr/index_en.php) Simon Egli and Nicolas Pauly
 * [Tag Der Schrift, Zurich, Switzerland](http://www.tagderschrift.org/) - [photos](https://plus.google.com/100858309774292261525/posts/aj477TvM2kr) Simon Egli
 * [TUG 2014, Portland, USA](http://tug.org/tug2014/) Dave Crossland
-* [Libre Graphics Meeting, Toronto, Canada](http://libregraphicsmeeting.org/2015) Peter Sikking
+* [Libre Graphics Meeting 2015, Toronto, Canada](http://libregraphicsmeeting.org/2015) Peter Sikking
 
 Meta
 
