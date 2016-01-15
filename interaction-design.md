@@ -107,7 +107,7 @@ Using the user scenarios as a guide and the functionality overview as a checklis
 
 * [13 Design Goals](https://github.com/metapolator/metapolator/wiki/interaction-design-goals)
 * [Metapolation Interaction Research](https://github.com/metapolator/metapolator/wiki/metapolation)
-* [The Zürich Report](https://github.com/metapolator/metapolator/wiki/the-Z%C3%BCrich-report)
+* [The Zurich Report](https://github.com/metapolator/metapolator/wiki/the-Zurich-report)
 
 ## Solutions Model
 
