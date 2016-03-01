@@ -1,2 +1,14 @@
-_This is an interaction design specification page by Peter Sikking, m+mi works, berlin._
+_This is an interaction design specification page by Peter Sikking, **m+mi works**, Berlin._
 
+## import; principles of handling and user notification
+
+Importing a ufo file into Metapolator should work _‘just like magic’_, but in reality that is (almost) impossible. This is simply because there is a set of preconditions for the data ufo to be acceptable, and beyond that the ufo itself can be corrupt or in an unknown format.
+
+The important questions are:
+
+* notify users of an error condition, or not?
+* auto-repair an error condition, or not?
+* admit and display (in a normal fashion) part-data with an error condition, or not?
+* admit a corrupt file, or not?
+
+These have to answered in a way that is **acceptable for the product** (Metapolator), **for users, and technologically** (developers). I.e. it is a classic interaction design challenge.
