@@ -12,3 +12,14 @@ The important questions are:
 * admit a corrupt file, or not?
 
 These have to answered in a way that is **acceptable for the product** (Metapolator), **for users, and technologically** (developers). I.e. it is a classic interaction design challenge.
+
+### notify users
+Why should user care about errors? They do not care about anything technical, and from the product side it is understood that the data inside Metapolator is different than the ufos and on-curve splines outside.
+
+Users care when—
+
+1. the ‘black’ of each and every glyph of the imported result does not match that of the ufo;
+* editing capabilities _in the Metapolator way_ are crippled for (part of) a glyph(s).
+
+Then users want to know about it and be able to take action to undo either condition.
+
