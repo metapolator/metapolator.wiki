@@ -2,11 +2,52 @@ _This is an interaction design research page maintained by Peter Sikking, **m+mi
 
 This page is a curated collection of all the _notes of interest_ posts by Peter Sikking, as posted the Metapolator G+ community. These posts are actually research summaries and analysis for the project.
 
-The page is reverse-chronologic and curated—the latter meaning that when insight improves, old cruft is up-cycled or weeded out. This page could also be known as the—
+The page is reverse-chronologic and curated—the latter meaning that when insight improves, old cruft is up-cycled or weeded out. This page could also be known as—
 
-## _read this every three months_ page
+## the _read this every three months_ page
 _(certainly Peter should… and do some gardening every time.)_
 
+
+ 
+### digging through the GX [fvar table](https://developer.apple.com/fonts/TrueType-Reference-Manual/RM06/Chap6fvar.html) and [gvar table](https://developer.apple.com/fonts/TrueType-Reference-Manual/RM06/Chap6gvar.html) documentation
+_2 Jul 2015_
+
+- they are interpolating on-curve truetype point coordinate deltas (as specified for the extremes of the axes, optimal for an in-between coord);
+- truetype curves are defined by on-curve points (~ bezier points) and off-curve points (~ bezier curve handles). these are all points and all of them get moved around by the deltas in the GX gvar table.
+- 4 default variation axes (width, weight, slant, optical sizes); ‘Other tags may be defined, but should be registered with Apple DTS (Developer Technical Support).’ it means that you dont know how unregistered tags may be exposed in system UIs, and the same unregistered tag in 2 fonts may do different things.
+- spacing and vertical metrics also can receive deltas;
+- named instances (== coords on the defined axes) can be part of a DX font;
+- the axes, with its ‘Normal’ in the origin work like our crossing master sequences—with (apart from the Normal) 2 or 3 masters per axis;
+- this is a small sub-set of our already specified metapolation variant.
+ 
+a LGM workshop _(more a mutual interview)_ with Loraine Furter about specimens
+_5 May 2015_
+
+- specimens are evaluation tools for type designers and promotion material for fonts. that creates dissimilar and overlapping needs (e.g. the promotion material is still evaluated for good-font qualities by typographers);
+- in specimens certain words/phrases are used (e.g. ‘Technics SL-1200’) that are related to the vibe of the font; this is used both by the designer of the font and in promotional material;
+- Loraine’s main point: the text in the specimen can be also the story of this font; we can do some nice things there from our data, for instance showing the linage (“font Aap was derived from Noot, which was from Mies, which was from Teun.”, or summarise (in BIG lines) the parameter settings that make this master, or the mix that makes this instance (and let’s keep thinking beyond the technical).﻿
+
+### evaluating an early Metapolator prototype, and the one from spring this year
+_18 Jul 2014_
+
+* very much a personal prototype, nobody but the creator can work with it.
+* surprisingly how working is still with a single-glyph view; in general limited evaluation options.
+* fly by numbers: feels quite a bit like forms filling, and then seeing what comes out of that; little can be done hands-on.
+* the pain of working glyph-by-glyph is still in the work with the skeletons.
+* 4-master metapolation using 2 sliders; of limited Utility.
+ 
+### evaluating Fontlab (fl) and Glyphs (gs) with Dan Reynolds and Rob Keller
+_3 Jul 2014_
+
+- in general, it really hurts to watch this glyph-by-glyph approach
+- in fl the separation of the glyph editing, metrics setting and evaluating in context is stark; putting these together in gs fells like a big step forward—we can take this further
+- in both apps working with curves is finicky (small handles)
+- functionality reminder: that a glyph is defined does not mean it should be exported as a result
+- the whole topic of how font designers annotate the state of development of glyphs of a font (finished/needs work) is solved primitively with color coding
+- gs sets an example for naturally handling a list of instances (not to just copy, but to live up to)
+- warning: glyph order is not a trivial issue (urgh)
+- working with outlines with handles on top of outlines with handles can quickly become a unwieldy mess﻿
+- None work at paragraph level so you need to systematically export your fonts and install them to test them in paragraphs.
  
 ### a conversation with Joancarles Casasín, Octavio Pardo and Jordi Embodas in Valencia
 _22 Jun 2014_
