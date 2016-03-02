@@ -20,7 +20,7 @@ _2 Jul 2015_
 - the axes, with its ‘Normal’ in the origin work like our crossing master sequences—with (apart from the Normal) 2 or 3 masters per axis;
 - this is a small sub-set of our already specified metapolation variant.
  
-a LGM workshop _(more a mutual interview)_ with Loraine Furter about specimens
+### a LGM workshop _(more a mutual interview)_ with Loraine Furter about specimens
 _5 May 2015_
 
 - specimens are evaluation tools for type designers and promotion material for fonts. that creates dissimilar and overlapping needs (e.g. the promotion material is still evaluated for good-font qualities by typographers);
