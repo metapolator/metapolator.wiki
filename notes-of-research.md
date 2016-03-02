@@ -6,8 +6,47 @@ The page is reverse-chronologic and curated—the latter meaning that when insig
 
 ## the _read this every three months_ page
 _(certainly Peter should… and do some gardening every time.)_
+ 
+### talking to Sonja Stange, hinting ninja at typetogether (truetype hinting, mainly)
+_25 Jul 2015_
 
+- got explained the system of hinting for all sizes (assigning extreme nodes to H/V stem groups) and for specific sizes (move points, also the curvature-defining points)
+- in fontlab, “it is still 1995” in workflow
+- takes a ~day for a single font (sometimes half that), each font in a family individually from scratch
+- would kill for interpolation of hinting
+- the goal is equal stems and even vertical metrics, as seen for different display sizes (in a waterfall)
+- Sonja does not like to touch the curvature-defining points, does it all with position points (this may be personal, we’ll see)
+- postscript hinting is much more global (less power but much faster to get done)
+- displays are going retina and this may reduce the need for hinting, but a lot more lo-res screens are popping up everywhere (think: internet of things)
 
+### postcards from granshan, Reading
+_23 Jul 2015_
+
+Gerard Unger, _Letterforms from the edge of Europe, 700–1200_
+ - designing a font to be ‘together’ (fully harmonised) is not the only way; there is also the opposite end of aiming for the eclectic _(ps: but without chaos, so still together)_
+
+Vaibhav Singh, _Pictures of things: context in the time of global design_
+- “letters outside their textual context mean nothing.” _(ps: well there is glyphs as material used by graphic designers)_
+- “development of typefaces always had a strong political idea behind it.” _(in the context of development of type design in india)﻿_
+
+Jo de Baerdemaeker, _Sherpa: the writing systems of the Himalayas_
+- this script was never printed in woodblock or metal
+- “each artist has the freedom to express themselves within the different styles” (in the contest of hand-made prayer wheels in Nepal/Bhutan)﻿
+
+Ben Mitchell, _What can Thai teach us about Latinisation?_
+- more structural variation (i.e. skeleton) across fonts in thai then in latin
+- remember, the loops in thai (loop style) are not serifs﻿
+
+Titus Nemeth, _Harmonised type design revisited_
+- the harmonisation of different scripts (for mixed use) does not necessarily mean that these scripts are designed with very similar strokes (i.e. stroke geometry &  parameters)
+- the latin fit-in-an-em-square approach does not work well for all scripts in the world
+- harmonising is not about making other scripts be ‘like latin’﻿
+
+Susanne Zippel, _The art of multilingual layouting_
+- no spaces in scripts like chinese, japanese, korean (so watch out how our specimens works for them)
+
+Thomas Phinney, _New Writing Systems: Amma & Adlam_
+- a script with 3 ascender lines, 2 cap heights, 2 baselines, 3 descender lines﻿
  
 ### digging through the GX [fvar table](https://developer.apple.com/fonts/TrueType-Reference-Manual/RM06/Chap6fvar.html) and [gvar table](https://developer.apple.com/fonts/TrueType-Reference-Manual/RM06/Chap6gvar.html) documentation
 _2 Jul 2015_
@@ -20,7 +59,7 @@ _2 Jul 2015_
 - the axes, with its ‘Normal’ in the origin work like our crossing master sequences—with (apart from the Normal) 2 or 3 masters per axis;
 - this is a small sub-set of our already specified metapolation variant.
  
-### a LGM workshop _(more a mutual interview)_ with Loraine Furter about specimens
+### an LGM workshop _(more a mutual interview)_ with Loraine Furter about specimens
 _5 May 2015_
 
 - specimens are evaluation tools for type designers and promotion material for fonts. that creates dissimilar and overlapping needs (e.g. the promotion material is still evaluated for good-font qualities by typographers);
@@ -75,7 +114,7 @@ _26 May 2014_
 - he latches exactly on to the one time that Knuth hints at metapolation…
 - …and goes on the argue that it cannot be by pointing out the incompatibility of different fonts.
 
-### the first Metapolator berlin meet
+### the first Metapolator Berlin meet
 _25 Apr 2014_
 
 - if this is not clear yet: we have to think carefully about the different ways that users can set up a font (trace scans, existing font import, draw from scratch)
