@@ -24,6 +24,7 @@ Users care when—
 Then users want to know about it and be able to take action to undo either condition.
 
 ## import notes
+from a hangout on 29-3-16
 
 * opens any zip
 * unpacking zip can fail: bad zip file
@@ -36,4 +37,16 @@ Then users want to know about it and be able to take action to undo either condi
 * ufo -> layers -> glyphset
   * one layer is the default
 * there is an option to only load a subset (potential for optimisation when we _really_ need it)
-* there can be lot for each import 
+* better to be strict on ufo format and loosen up later
+* there can be log for each import, saying per glyph what went wrong
+
+per glyph:
+
+* wrong starting point, will initially display correct, needs to be fixed beforehand
+  * detect: is skeleton line within the black?
+    * if not: show skeleton line to user, they decided OK, or repair (externally)
+* when pen stroke fails, do it as contour
+  * users need to know why pen stroke afield
+* no of points < 4 (i.e. 2)
+  * can be made to work, but not now
+* points made in pairs based on their numbering (1, N; 2, N-1; …)
