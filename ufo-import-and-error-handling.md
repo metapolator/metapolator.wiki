@@ -23,3 +23,17 @@ Users care when—
 
 Then users want to know about it and be able to take action to undo either condition.
 
+## import notes
+
+* opens any zip
+* unpacking zip can fail: bad zip file
+* within zip can be a tree of (zipped) ufo folders
+  * desirable to traverse this whole tree and load all ufos in them
+  * later: ask which ones should be loaded
+* read in ufo
+  * ufo not valid
+  * ufo version not supported
+* ufo -> layers -> glyphset
+  * one layer is the default
+* there is an option to only load a subset (potential for optimisation when we _really_ need it)
+* there can be lot for each import 
