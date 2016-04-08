@@ -23,8 +23,19 @@ Users care when—
 
 Then users want to know about it and be able to take action to undo either condition.
 
-## import notes
-from a hangout on 29-3-16
+## _work-in-progress_ interaction of the import process
+
+1. Import ufo shows a file dialog that only allows to pick zip files;
+* the moment a zip file is selected—file dialog closes—is the moment the user feedback of the import process starts—
+  * the location where the imports process _lives_ is the master section _(one or more masters are being created by this import)_; **all import feedback** takes place here;
+  * feedback is in the form of a new item in the master list, a **feedback item** , completely filled with ‘spinning indefinite’ progress feedback and a Cancel button/link—that cancels, immediately, the import;
+  * if the import is **performed in a separate thread**, the rest of Metapolator can be **available to keep working** for users.
+* when we support it: when more than one ufo is stored in the zip, we create an extra feedback item for every extra extra ufo in the zip;
+* errors during this section of the import are of the bad-zip or bad-ufo kind and can be dealt with by a simple error dialog—which is shown the moment the corresponding feedback item disappears from the master section;
+* 
+
+### import notes
+from a hangout between peter and Lasse on 29-3-16
 
 * opens any zip
 * unpacking zip can fail: bad zip file
