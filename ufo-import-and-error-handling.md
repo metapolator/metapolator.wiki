@@ -23,7 +23,8 @@ Users care when—
 
 Then users want to know about it and be able to take action to undo either condition.
 
-## _work-in-progress_ interaction of the import process
+## interaction of the import process
+_work-in-progress_
 
 1. Import ufo shows a file dialog that only allows to pick zip files;
 * the moment a zip file is selected—file dialog closes—is the moment the user feedback of the import process starts—
@@ -32,7 +33,11 @@ Then users want to know about it and be able to take action to undo either condi
   * if the import is **performed in a separate thread**, the rest of Metapolator can be **available to keep working** for users.
 * when we support it: when more than one ufo is stored in the zip, we create an extra feedback item for every extra extra ufo in the zip;
 * errors during this section of the import are of the bad-zip or bad-ufo kind and can be dealt with by a simple error dialog—which is shown the moment the corresponding feedback item disappears from the master section;
-* 
+* here is the point that for each ufo being imported, the switch is made to work glyph-by-glyph—
+  * the total number of glyphs in this ufo can be known, and the number of glyphs that have been processed;
+  * the feedback item switches to ‘XY%’ progress feedback, updated after the completion of every glyph, and still a Cancel button/link.
+* when all glyphs (of the default layer) of a ufo have been imported, the feedback item changes into a normal master list item, representing the imported ufo;
+  * if there were errors or warnings for one or more glyphs, these are **listed on a nice web page** (as a result of the logging present, combined with some page design nous from our community) that serves as a **shopping list**—either on screen or printed (natch)—for checking them out and possibly addressing them.
 
 ### import notes
 from a hangout between peter and Lasse on 29-3-16
